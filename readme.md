@@ -1,4 +1,4 @@
-# MKE4 with Cilium and AWS Integration
+# MKE4 Cluster on AWS
 
 This repository provides an automated Terraform-based installation of **MKE4k**, along with AWS integrations such as:
 - **AWS Cloud Controller Manager**
