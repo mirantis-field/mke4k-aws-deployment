@@ -1,11 +1,11 @@
-# MKE4 Cluster on AWS
+# MKE4k Cluster on AWS
 
 This repository provides an automated Terraform-based installation of **MKE4k**, along with AWS integrations such as:
 - **AWS Cloud Controller Manager**
 - **AWS EBS CSI Driver**
 - **AWS EBS StorageClass**
 
-By using this Terraform setup, you can quickly deploy a **MKE4** cluster on AWS with cloud provider integration and persistent storage via **EBS**.
+By using this Terraform setup, you can quickly deploy a **MKE4k** cluster on AWS with cloud provider integration and persistent storage via **EBS**.
 
 ---
 
